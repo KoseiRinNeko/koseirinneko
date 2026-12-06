@@ -46,11 +46,11 @@
 ### GitHub Stats
 
 <div align="left">
-  <a href="https://github.com/MahiroONIMAI">
-    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=MahiroONIMAI&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <a href="https://github.com/KoseiRinNeko">
+    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=KoseiRinNeko&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats"/>
   </a>
 </div>
 
 <p align="left">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=MahiroONIMAI&layout=compact&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=KoseiRinNeko&layout=compact&hide_border=true" alt="Top Languages"/>
 </p>
